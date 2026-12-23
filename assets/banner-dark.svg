@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="232" viewBox="0 0 840 232" fill="none">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="840" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#141B27"/>
+    </linearGradient>
+    <radialGradient id="glowWarm-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 40) rotate(135) scale(340 240)">
+      <stop offset="0%" stop-color="#F5A962" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F5A962" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCool-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 215) rotate(-20) scale(340 200)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad-dark" x1="150" y1="80" x2="480" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF7ED"/>
+      <stop offset="55%" stop-color="#FDBA74"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+    <pattern id="dots-dark" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#94A3B8" fill-opacity="0.10"/>
+    </pattern>
+    <clipPath id="cardClip-dark">
+      <rect x="1" y="1" width="838" height="230" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .pulse { animation: pulse 2.6s ease-in-out infinite; }
+    .float1 { animation: floatA 4.6s ease-in-out infinite; }
+    .float2 { animation: floatB 5.2s ease-in-out infinite; }
+    .float3 { animation: floatA 5.8s ease-in-out infinite 0.7s; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes floatA {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes floatB {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(4px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse, .float1, .float2, .float3 { animation: none; }
+    }
+  </style>
+
+  <!-- Main Card -->
+  <g clip-path="url(#cardClip-dark)">
+    <rect x="1" y="1" width="838" height="230" rx="20" fill="url(#bg-dark)"/>
+    <rect x="1" y="1" width="838" height="230" fill="url(#dots-dark)"/>
+    <rect x="1" y="1" width="838" height="230" fill="url(#glowWarm-dark)"/>
+    <rect x="1" y="1" width="838" height="230" fill="url(#glowCool-dark)"/>
+  </g>
+  <rect x="1" y="1" width="838" height="230" rx="20" stroke="#263143" stroke-width="1.2"/>
+
+  <!-- Left Content -->
+  <!-- Status Pill -->
+  <rect x="42" y="34" width="216" height="28" rx="14" fill="#1B2434" stroke="#2C394F" stroke-width="1"/>
+  <circle cx="58" cy="48" r="4" fill="#34D399" class="pulse"/>
+  <text x="70" y="52.5" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.4" fill="#CBD5E1">ONLINE · GITHUB EXPLORER</text>
+
+  <!-- Main Heading -->
+  <text x="42" y="110" class="sans" font-size="35" font-weight="700" fill="#F3F4F6">Hi, I&apos;m <tspan fill="url(#nameGrad-dark)">potatomilk666</tspan></text>
+
+  <!-- Subtitle -->
+  <text x="42" y="144" class="sans" font-size="15.5" font-weight="500" fill="#A1AEBE">热爱音乐、电子游戏、硬件设备、睡觉与美食的生活玩家</text>
+
+  <!-- Bottom Accent Chips -->
+  <g transform="translate(42, 168)">
+    <rect x="0" y="0" width="128" height="30" rx="15" fill="#1B2434" stroke="#2C394F" stroke-width="1"/>
+    <circle cx="16" cy="15" r="4" fill="#A78BFA"/>
+    <text x="28" y="19.5" class="sans" font-size="12.5" font-weight="500" fill="#CBD5E1">GitHub 新手村</text>
+
+    <rect x="138" y="0" width="122" height="30" rx="15" fill="#1B2434" stroke="#2C394F" stroke-width="1"/>
+    <circle cx="154" cy="15" r="4" fill="#34D399"/>
+    <text x="166" y="19.5" class="sans" font-size="12.5" font-weight="500" fill="#CBD5E1">数码硬件折腾</text>
+
+    <rect x="270" y="0" width="122" height="30" rx="15" fill="#1B2434" stroke="#2C394F" stroke-width="1"/>
+    <circle cx="286" cy="15" r="4" fill="#FB923C"/>
+    <text x="298" y="19.5" class="sans" font-size="12.5" font-weight="500" fill="#CBD5E1">干饭睡觉选手</text>
+  </g>
+
+  <!-- Right Constellation Cluster (5 Interests) -->
+  <!-- Subtle connector paths -->
+  <g stroke="#334155" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.75">
+    <line x1="595" y1="74" x2="679" y2="62"/>
+    <line x1="679" y1="62" x2="764" y2="78"/>
+    <line x1="595" y1="74" x2="626" y2="158"/>
+    <line x1="679" y1="62" x2="626" y2="158"/>
+    <line x1="679" y1="62" x2="722" y2="156"/>
+    <line x1="764" y1="78" x2="722" y2="156"/>
+    <line x1="626" y1="158" x2="722" y2="156"/>
+  </g>
+
+  <!-- Tile 1: Music (Headphones) -->
+  <g class="float1">
+    <rect x="562" y="42" width="66" height="66" rx="18" fill="#172030" stroke="#2B384E" stroke-width="1.2"/>
+    <rect x="570" y="50" width="50" height="50" rx="12" fill="#241D3B"/>
+    <g transform="translate(581, 61)" stroke="#A78BFA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M3 17v-3a11 11 0 0 1 22 0v3"/>
+      <rect x="2" y="16" width="5" height="9" rx="2.5" fill="#A78BFA" fill-opacity="0.22"/>
+      <rect x="21" y="16" width="5" height="9" rx="2.5" fill="#A78BFA" fill-opacity="0.22"/>
+    </g>
+  </g>
+
+  <!-- Tile 2: Gaming (Controller) -->
+  <g class="float2">
+    <rect x="644" y="26" width="70" height="70" rx="19" fill="#172030" stroke="#2B384E" stroke-width="1.2"/>
+    <rect x="652" y="34" width="54" height="54" rx="13" fill="#13293D"/>
+    <g transform="translate(664, 47)" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M6 5h18a5 5 0 0 1 4.9 4.1l1.2 7.2a4 4 0 0 1-6.8 3.4l-2.6-2.5H9.3l-2.6 2.5a4 4 0 0 1-6.8-3.4l1.2-7.2A5 5 0 0 1 6 5z" fill="#38BDF8" fill-opacity="0.16"/>
+      <line x1="9" y1="9.5" x2="9" y2="14.5"/>
+      <line x1="6.5" y1="12" x2="11.5" y2="12"/>
+      <circle cx="20.5" cy="10.5" r="1.2" fill="#38BDF8" stroke="none"/>
+      <circle cx="23.5" cy="13" r="1.2" fill="#38BDF8" stroke="none"/>
+    </g>
+  </g>
+
+  <!-- Tile 3: Hardware (CPU Chip) -->
+  <g class="float3">
+    <rect x="731" y="45" width="66" height="66" rx="18" fill="#172030" stroke="#2B384E" stroke-width="1.2"/>
+    <rect x="739" y="53" width="50" height="50" rx="12" fill="#122C2A"/>
+    <g transform="translate(750, 64)" stroke="#34D399" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <rect x="6" y="6" width="16" height="16" rx="3" fill="#34D399" fill-opacity="0.18"/>
+      <rect x="10.5" y="10.5" width="7" height="7" rx="1.2"/>
+      <line x1="10" y1="2" x2="10" y2="6"/>
+      <line x1="18" y1="2" x2="18" y2="6"/>
+      <line x1="10" y1="22" x2="10" y2="26"/>
+      <line x1="18" y1="22" x2="18" y2="26"/>
+      <line x1="2" y1="10" x2="6" y2="10"/>
+      <line x1="2" y1="18" x2="6" y2="18"/>
+      <line x1="22" y1="10" x2="26" y2="10"/>
+      <line x1="22" y1="18" x2="26" y2="18"/>
+    </g>
+  </g>
+
+  <!-- Tile 4: Sleep (Crescent Moon + Star) -->
+  <g class="float2">
+    <rect x="591" y="124" width="70" height="70" rx="19" fill="#172030" stroke="#2B384E" stroke-width="1.2"/>
+    <rect x="599" y="132" width="54" height="54" rx="13" fill="#1D2040"/>
+    <g transform="translate(612, 145)" stroke="#818CF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M21 15.5A9.5 9.5 0 1 1 12.5 4a7.4 7.4 0 0 0 8.5 11.5z" fill="#818CF8" fill-opacity="0.22"/>
+      <path d="M19 4l1 2.2L22.2 7 20 8l-1 2.2L18 8l-2.2-1L18 6.2z" fill="#FBBF24" stroke="none"/>
+    </g>
+  </g>
+
+  <!-- Tile 5: Food (Steaming Ramen Bowl) -->
+  <g class="float1">
+    <rect x="687" y="122" width="70" height="70" rx="19" fill="#172030" stroke="#2B384E" stroke-width="1.2"/>
+    <rect x="695" y="130" width="54" height="54" rx="13" fill="#332018"/>
+    <g transform="translate(708, 143)" stroke="#FB923C" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M3 13h22a11 11 0 0 1-22 0z" fill="#FB923C" fill-opacity="0.2"/>
+      <line x1="9" y1="24" x2="19" y2="24"/>
+      <path d="M10 9c0-1.5 1.2-2.2 1.2-3.7"/>
+      <path d="M15 9c0-1.5 1.2-2.2 1.2-3.7"/>
+      <line x1="17" y1="13" x2="24" y2="5"/>
+      <line x1="20.5" y1="13" x2="26" y2="7.5"/>
+    </g>
+  </g>
+</svg>
