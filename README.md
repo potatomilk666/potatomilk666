@@ -38,10 +38,14 @@ favorite_stuff:
 daily_loop: "干饭 (HP+999) → 听歌 / 折腾硬件 / 沉浸打单机 → 睡觉存档 → 循环"
 ```
 
+### ✦ 我的小项目 · `MY_PROJECTS`
+
+- 🎮 **[solo-game-log](https://github.com/potatomilk666/solo-game-log)** — Y2K 复古终端风单机游戏通关记录本 & 「今晚玩什么」抽签器（纯 Python 标准库）
+
 ### ✦ 存档进度 · `SAVE_SLOTS`
 
 - [x] `SLOT 01` · 点亮 Y2K 风格 GitHub 个人主页名片
-- [ ] `SLOT 02` · 上传第一个好玩的小项目
+- [x] `SLOT 02` · 上传第一个好玩的小项目（[solo-game-log](https://github.com/potatomilk666/solo-game-log)）
 - [ ] `SLOT 03` · 持续收集和折腾更多有趣的工具与代码
 
 ---
