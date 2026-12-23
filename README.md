@@ -42,6 +42,7 @@ daily_loop: "干饭 (HP+999) → 听歌 / 折腾硬件 / 沉浸打单机 → 睡
 
 - 💼 **[Portfolio](https://github.com/potatomilk666/portfolio)** — 极简专业风开发者个人作品集网站（中英双语切换 + 可打印 PDF 概览，[在线访问](https://portfolio-946495631813.asia-southeast1.run.app)）
 - 🔗 **[ShortLink](https://github.com/potatomilk666/shortlink)** — 极简专业风全栈短链生成与实时访问统计服务（React + TypeScript + Node.js + Firestore，[在线体验](https://shortlink-946495631813.asia-southeast1.run.app)）
+- 📚 **[MarkVault API](https://github.com/potatomilk666/markvault-api)** — Python FastAPI + SQLite FTS5 全文检索书签 API（Pydantic v2 + API Key 鉴权 + 滑动窗口限流 + Pytest + Docker）
 - 🎮 **[solo-game-log](https://github.com/potatomilk666/solo-game-log)** — Y2K 复古终端风单机游戏通关记录本 & 「今晚玩什么」抽签器（纯 Python 标准库）
 
 ### ✦ 存档进度 · `SAVE_SLOTS`
