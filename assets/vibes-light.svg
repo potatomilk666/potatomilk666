@@ -1,78 +1,129 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="278" viewBox="0 0 840 278" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="296" viewBox="0 0 840 296" fill="none">
   <defs>
     <linearGradient id="cbg-light" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#FCF9F4"/>
+      <stop offset="100%" stop-color="#F0F5FF"/>
+    </linearGradient>
+    <linearGradient id="featBg-light" x1="0" y1="0" x2="510" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EAEFFF"/>
+    </linearGradient>
+    <linearGradient id="featBorder-light" x1="0" y1="0" x2="510" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="55%" stop-color="#C7D8FF"/>
+      <stop offset="100%" stop-color="#DB2777"/>
     </linearGradient>
     <linearGradient id="sleepBar-light" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#4F46E5"/>
-      <stop offset="100%" stop-color="#D97706"/>
+      <stop offset="0%" stop-color="#DB2777"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#84CC16"/>
     </linearGradient>
+    <radialGradient id="featGlow-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(460 28) rotate(140) scale(220 130)">
+      <stop offset="0%" stop-color="#00C8FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00C8FF" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="featClip-light">
+      <rect x="0" y="0" width="510" height="146" rx="18"/>
+    </clipPath>
   </defs>
 
   <style>
     .sans { font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
     .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
-    .eq1 { transform-box: fill-box; transform-origin: bottom; animation: eq 1.1s ease-in-out infinite; }
-    .eq2 { transform-box: fill-box; transform-origin: bottom; animation: eq 1.4s ease-in-out infinite 0.2s; }
-    .eq3 { transform-box: fill-box; transform-origin: bottom; animation: eq 0.95s ease-in-out infinite 0.4s; }
-    .eq4 { transform-box: fill-box; transform-origin: bottom; animation: eq 1.25s ease-in-out infinite 0.1s; }
+    .eq1 { transform-box: fill-box; transform-origin: bottom; animation: eq 1.05s ease-in-out infinite; }
+    .eq2 { transform-box: fill-box; transform-origin: bottom; animation: eq 1.35s ease-in-out infinite 0.15s; }
+    .eq3 { transform-box: fill-box; transform-origin: bottom; animation: eq 0.9s ease-in-out infinite 0.35s; }
+    .eq4 { transform-box: fill-box; transform-origin: bottom; animation: eq 1.2s ease-in-out infinite 0.05s; }
+    .eq5 { transform-box: fill-box; transform-origin: bottom; animation: eq 1.1s ease-in-out infinite 0.25s; }
     @keyframes eq {
-      0%, 100% { transform: scaleY(0.42); }
+      0%, 100% { transform: scaleY(0.35); }
       50% { transform: scaleY(1); }
     }
     @media (prefers-reduced-motion: reduce) {
-      .eq1, .eq2, .eq3, .eq4 { animation: none; }
+      .eq1, .eq2, .eq3, .eq4, .eq5 { animation: none; }
     }
   </style>
 
-  <!-- ROW 1: 3 Cards (270px wide each, gap 14px) -->
+  <!-- ROW 1: Featured Single-Player Gaming Card (510px) + Music Card (314px) -->
 
-  <!-- Card 1: Music -->
+  <!-- Card 1 (HERO): Single-Player Gaming -->
   <g transform="translate(1, 1)">
-    <rect width="270" height="130" rx="16" fill="url(#cbg-light)" stroke="#E5DDD0" stroke-width="1.2"/>
-    <rect x="18" y="18" width="38" height="38" rx="11" fill="#F3EEFF"/>
-    <g transform="translate(26, 26)" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
-      <path d="M2 14v-2.5a9 9 0 0 1 18 0V14"/>
-      <rect x="1.5" y="13" width="4" height="7" rx="2" fill="#7C3AED" fill-opacity="0.22"/>
-      <rect x="16.5" y="13" width="4" height="7" rx="2" fill="#7C3AED" fill-opacity="0.22"/>
+    <g clip-path="url(#featClip-light)">
+      <rect width="510" height="146" rx="18" fill="url(#featBg-light)"/>
+      <rect width="510" height="146" fill="url(#featGlow-light)"/>
+      <!-- Glossy top bevel sheen -->
+      <rect x="0" y="0" width="510" height="22" fill="#FFFFFF" fill-opacity="0.65"/>
     </g>
-    <!-- Animated Equalizer -->
-    <g transform="translate(222, 26)" fill="#7C3AED">
-      <rect x="0" y="6" width="4" height="16" rx="2" class="eq1"/>
-      <rect x="7" y="2" width="4" height="20" rx="2" class="eq2"/>
-      <rect x="14" y="8" width="4" height="14" rx="2" class="eq3"/>
-      <rect x="21" y="4" width="4" height="18" rx="2" class="eq4"/>
+    <rect width="510" height="146" rx="18" stroke="url(#featBorder-light)" stroke-width="1.6"/>
+
+    <!-- Icon Badge -->
+    <rect x="20" y="18" width="44" height="44" rx="13" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.3"/>
+    <g transform="translate(30, 30)" stroke="#0284C7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M5 3h14a4 4 0 0 1 3.9 3.3l1 5.8a3.2 3.2 0 0 1-5.4 2.7L16.4 13H7.6l-2.1 1.8a3.2 3.2 0 0 1-5.4-2.7l1-5.8A4 4 0 0 1 5 3z" fill="#0284C7" fill-opacity="0.22"/>
+      <line x1="7.5" y1="6.5" x2="7.5" y2="10.5"/>
+      <line x1="5.5" y1="8.5" x2="9.5" y2="8.5"/>
+      <circle cx="16.5" cy="7.5" r="1.1" fill="#DB2777" stroke="none"/>
+      <circle cx="19" cy="9.5" r="1.1" fill="#84CC16" stroke="none"/>
     </g>
-    <text x="18" y="82" class="sans" font-size="16.5" font-weight="700" fill="#1C1917">音乐</text>
-    <text x="60" y="81.5" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#7C3AED">MUSIC</text>
-    <text x="18" y="107" class="sans" font-size="12.5" fill="#57534E">戴上耳机，随时切入专属 BGM</text>
+
+    <!-- Featured Y2K HUD Badges -->
+    <rect x="314" y="20" width="90" height="24" rx="12" fill="#84CC16"/>
+    <text x="359" y="35.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="800" fill="#142603">MAIN HOBBY</text>
+    <rect x="412" y="20" width="78" height="24" rx="12" fill="#E0F2FE" stroke="#0284C7" stroke-opacity="0.65" stroke-width="1"/>
+    <text x="451" y="35.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#0284C7">1P · SOLO</text>
+
+    <!-- Decorative 4-pt Star -->
+    <path d="M 474 104 Q 476.4 111.6 484 114 Q 476.4 116.4 474 124 Q 471.6 116.4 464 114 Q 471.6 111.6 474 104 Z" fill="#0284C7" opacity="0.75"/>
+    <path d="M 454 119 Q 455.2 122.8 459 124 Q 455.2 125.2 454 129 Q 452.8 125.2 449 124 Q 452.8 122.8 454 119 Z" fill="#DB2777" opacity="0.85"/>
+
+    <!-- Text Content -->
+    <text x="76" y="38" class="sans" font-size="19" font-weight="800" fill="#0F1733">单机游戏</text>
+    <text x="162" y="37.5" class="mono" font-size="11.5" font-weight="700" letter-spacing="0.9" fill="#0284C7">SINGLE-PLAYER</text>
+    <text x="76" y="59" class="sans" font-size="12.5" fill="#3E4C73">独享剧情与沉浸世界，不用等队友，随时存档开启冒险</text>
+
+    <!-- Mini Single-Player Y2K Tags -->
+    <g transform="translate(20, 96)">
+      <rect x="0" y="0" width="90" height="26" rx="13" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="45" y="17" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#1E2C59">沉浸剧情党</text>
+
+      <rect x="100" y="0" width="96" height="26" rx="13" fill="#FFFFFF" stroke="#DB2777" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="148" y="17" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#1E2C59">按自己节奏玩</text>
+
+      <rect x="206" y="0" width="104" height="26" rx="13" fill="#FFFFFF" stroke="#7C3AED" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="258" y="17" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#7C3AED">SAVE SLOT 01</text>
+    </g>
   </g>
 
-  <!-- Card 2: Video Games -->
-  <g transform="translate(285, 1)">
-    <rect width="270" height="130" rx="16" fill="url(#cbg-light)" stroke="#E5DDD0" stroke-width="1.2"/>
-    <rect x="18" y="18" width="38" height="38" rx="11" fill="#E6F4FE"/>
-    <g transform="translate(25, 27)" stroke="#0284C7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
-      <path d="M5 4h14a4 4 0 0 1 3.9 3.3l1 5.8a3.2 3.2 0 0 1-5.4 2.7L16.4 14H7.6l-2.1 1.8a3.2 3.2 0 0 1-5.4-2.7l1-5.8A4 4 0 0 1 5 4z" fill="#0284C7" fill-opacity="0.18"/>
-      <line x1="7.5" y1="7.5" x2="7.5" y2="11.5"/>
-      <line x1="5.5" y1="9.5" x2="9.5" y2="9.5"/>
-      <circle cx="16.5" cy="8.5" r="1" fill="#0284C7" stroke="none"/>
-      <circle cx="19" cy="10.5" r="1" fill="#0284C7" stroke="none"/>
+  <!-- Card 2: Music (314px wide) -->
+  <g transform="translate(525, 1)">
+    <rect width="314" height="146" rx="18" fill="url(#cbg-light)" stroke="#A5B8E6" stroke-width="1.3"/>
+    <rect x="20" y="18" width="42" height="42" rx="13" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.2"/>
+    <g transform="translate(30, 28)" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M2 14v-2.5a9 9 0 0 1 18 0V14"/>
+      <rect x="1.5" y="13" width="4" height="7" rx="2" fill="#7C3AED" fill-opacity="0.25"/>
+      <rect x="16.5" y="13" width="4" height="7" rx="2" fill="#7C3AED" fill-opacity="0.25"/>
     </g>
-    <rect x="192" y="25" width="60" height="22" rx="11" fill="#E6F4FE"/>
-    <text x="222" y="39.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#0284C7">GG · HF</text>
-    <text x="18" y="82" class="sans" font-size="16.5" font-weight="700" fill="#1C1917">电子游戏</text>
-    <text x="92" y="81.5" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#0284C7">GAMING</text>
-    <text x="18" y="107" class="sans" font-size="12.5" fill="#57534E">沉浸虚拟世界，快乐随时开局</text>
+    <!-- Y2K Cyber Equalizer -->
+    <g transform="translate(248, 25)" fill="#7C3AED">
+      <rect x="0" y="8" width="5" height="18" rx="2.5" class="eq1" fill="#0284C7"/>
+      <rect x="8" y="2" width="5" height="24" rx="2.5" class="eq2" fill="#7C3AED"/>
+      <rect x="16" y="10" width="5" height="16" rx="2.5" class="eq3" fill="#DB2777"/>
+      <rect x="24" y="4" width="5" height="22" rx="2.5" class="eq4" fill="#7C3AED"/>
+      <rect x="32" y="9" width="5" height="17" rx="2.5" class="eq5" fill="#84CC16"/>
+    </g>
+    <text x="20" y="88" class="sans" font-size="17" font-weight="800" fill="#0F1733">音乐</text>
+    <text x="64" y="87.5" class="mono" font-size="11" font-weight="700" letter-spacing="0.8" fill="#7C3AED">BGM · LOOP</text>
+    <text x="20" y="114" class="sans" font-size="12.5" fill="#3E4C73">戴上耳机，随时切入专属 BGM 频道</text>
   </g>
+
+  <!-- ROW 2: 3 Equal Cards (270px wide each, gap 14px) -->
 
   <!-- Card 3: Hardware -->
-  <g transform="translate(569, 1)">
-    <rect width="270" height="130" rx="16" fill="url(#cbg-light)" stroke="#E5DDD0" stroke-width="1.2"/>
-    <rect x="18" y="18" width="38" height="38" rx="11" fill="#E6F7F0"/>
+  <g transform="translate(1, 161)">
+    <rect width="270" height="132" rx="18" fill="url(#cbg-light)" stroke="#A5B8E6" stroke-width="1.3"/>
+    <rect x="18" y="18" width="38" height="38" rx="11" fill="#D1FAE5" stroke="#059669" stroke-width="1.2"/>
     <g transform="translate(26, 26)" stroke="#059669" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
-      <rect x="5" y="5" width="12" height="12" rx="2.5" fill="#059669" fill-opacity="0.2"/>
+      <rect x="5" y="5" width="12" height="12" rx="2.5" fill="#059669" fill-opacity="0.22"/>
       <rect x="8.5" y="8.5" width="5" height="5" rx="1"/>
       <line x1="8" y1="1.5" x2="8" y2="5"/>
       <line x1="14" y1="1.5" x2="14" y2="5"/>
@@ -83,50 +134,48 @@
       <line x1="17" y1="8" x2="20.5" y2="8"/>
       <line x1="17" y1="14" x2="20.5" y2="14"/>
     </g>
-    <rect x="176" y="25" width="76" height="22" rx="11" fill="#E6F7F0"/>
-    <text x="214" y="39.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#059669">TECH GEAR</text>
-    <text x="18" y="82" class="sans" font-size="16.5" font-weight="700" fill="#1C1917">硬件设备</text>
-    <text x="92" y="81.5" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#059669">HARDWARE</text>
-    <text x="18" y="107" class="sans" font-size="12.5" fill="#57534E">喜欢研究数码外设与好玩的新硬件</text>
+    <rect x="172" y="25" width="80" height="22" rx="11" fill="#D1FAE5" stroke="#059669" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="212" y="39.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#059669">SYS · GEAR</text>
+    <text x="18" y="84" class="sans" font-size="16.5" font-weight="800" fill="#0F1733">硬件设备</text>
+    <text x="92" y="83.5" class="mono" font-size="11" font-weight="700" letter-spacing="0.7" fill="#059669">HARDWARE</text>
+    <text x="18" y="109" class="sans" font-size="12.5" fill="#3E4C73">喜欢折腾数码外设与好玩的新硬件</text>
   </g>
 
-  <!-- ROW 2: 2 Wide Cards (412px wide each, gap 14px) -->
-
   <!-- Card 4: Sleep -->
-  <g transform="translate(1, 145)">
-    <rect width="412" height="130" rx="16" fill="url(#cbg-light)" stroke="#E5DDD0" stroke-width="1.2"/>
-    <rect x="20" y="18" width="38" height="38" rx="11" fill="#EEF0FF"/>
-    <g transform="translate(28, 26)" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
-      <path d="M17.5 13A7.8 7.8 0 1 1 10.5 3.5a6.2 6.2 0 0 0 7 9.5z" fill="#4F46E5" fill-opacity="0.22"/>
-      <path d="M16 3l.8 1.8 1.8.8-1.8.8-.8 1.8-.8-1.8-1.8-.8 1.8-.8z" fill="#D97706" stroke="none"/>
+  <g transform="translate(285, 161)">
+    <rect width="270" height="132" rx="18" fill="url(#cbg-light)" stroke="#A5B8E6" stroke-width="1.3"/>
+    <rect x="18" y="18" width="38" height="38" rx="11" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.2"/>
+    <g transform="translate(26, 26)" stroke="#DB2777" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M17.5 13A7.8 7.8 0 1 1 10.5 3.5a6.2 6.2 0 0 0 7 9.5z" fill="#DB2777" fill-opacity="0.24"/>
+      <path d="M 16.5 2.5 Q 17.22 4.78 19.5 5.5 Q 17.22 6.22 16.5 8.5 Q 15.78 6.22 13.5 5.5 Q 15.78 4.78 16.5 2.5 Z" fill="#84CC16" stroke="none"/>
     </g>
-    <!-- Recharge Bar -->
-    <g transform="translate(232, 24)">
-      <text x="160" y="10" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#4F46E5">RECHARGE 100%</text>
-      <rect x="44" y="17" width="116" height="7" rx="3.5" fill="#E7E2D9"/>
-      <rect x="44" y="17" width="116" height="7" rx="3.5" fill="url(#sleepBar-light)"/>
+    <!-- Cyber Recharge Bar -->
+    <g transform="translate(132, 23)">
+      <text x="120" y="10" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#DB2777">REST 100%</text>
+      <rect x="18" y="17" width="102" height="7" rx="3.5" fill="#D6E2FF"/>
+      <rect x="18" y="17" width="102" height="7" rx="3.5" fill="url(#sleepBar-light)"/>
     </g>
-    <text x="20" y="82" class="sans" font-size="16.5" font-weight="700" fill="#1C1917">睡觉</text>
-    <text x="62" y="81.5" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#4F46E5">SLEEP MODE</text>
-    <text x="20" y="107" class="sans" font-size="12.5" fill="#57534E">人类最高效的充电方式，一觉回满血量</text>
+    <text x="18" y="84" class="sans" font-size="16.5" font-weight="800" fill="#0F1733">睡觉</text>
+    <text x="60" y="83.5" class="mono" font-size="11" font-weight="700" letter-spacing="0.7" fill="#DB2777">SLEEP MODE</text>
+    <text x="18" y="109" class="sans" font-size="12.5" fill="#3E4C73">最强回血方式，一觉恢复满格电量</text>
   </g>
 
   <!-- Card 5: Food -->
-  <g transform="translate(427, 145)">
-    <rect width="412" height="130" rx="16" fill="url(#cbg-light)" stroke="#E5DDD0" stroke-width="1.2"/>
-    <rect x="20" y="18" width="38" height="38" rx="11" fill="#FFF1E6"/>
-    <g transform="translate(28, 26)" stroke="#EA580C" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
-      <path d="M2 11h18a9 9 0 0 1-18 0z" fill="#EA580C" fill-opacity="0.22"/>
+  <g transform="translate(569, 161)">
+    <rect width="270" height="132" rx="18" fill="url(#cbg-light)" stroke="#A5B8E6" stroke-width="1.3"/>
+    <rect x="18" y="18" width="38" height="38" rx="11" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.2"/>
+    <g transform="translate(26, 26)" stroke="#EA580C" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M2 11h18a9 9 0 0 1-18 0z" fill="#EA580C" fill-opacity="0.24"/>
       <line x1="7" y1="20" x2="15" y2="20"/>
       <path d="M7.5 7.5c0-1.2 1-1.8 1-3"/>
       <path d="M11.5 7.5c0-1.2 1-1.8 1-3"/>
       <line x1="14" y1="11" x2="19.5" y2="4"/>
       <line x1="16.8" y1="11" x2="21.2" y2="6"/>
     </g>
-    <rect x="314" y="25" width="78" height="22" rx="11" fill="#FFF1E6"/>
-    <text x="353" y="39.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#EA580C">GOOD FOOD</text>
-    <text x="20" y="82" class="sans" font-size="16.5" font-weight="700" fill="#1C1917">美食</text>
-    <text x="62" y="81.5" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#EA580C">FOODIE</text>
-    <text x="20" y="107" class="sans" font-size="12.5" fill="#57534E">探索一切好吃的，唯有美味与好觉不可辜负</text>
+    <rect x="182" y="25" width="70" height="22" rx="11" fill="#FFEDD5" stroke="#EA580C" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="217" y="39.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="800" fill="#EA580C">HP +999</text>
+    <text x="18" y="84" class="sans" font-size="16.5" font-weight="800" fill="#0F1733">美食</text>
+    <text x="60" y="83.5" class="mono" font-size="11" font-weight="700" letter-spacing="0.7" fill="#EA580C">FOODIE</text>
+    <text x="18" y="109" class="sans" font-size="12.5" fill="#3E4C73">探索一切好吃的，美味不可辜负</text>
   </g>
 </svg>

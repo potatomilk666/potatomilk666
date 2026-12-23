@@ -2,47 +2,50 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img alt="potatomilk666 GitHub Profile Banner" src="./assets/banner-dark.svg" width="100%" />
+    <img alt="potatomilk666 Y2K GitHub Profile Banner" src="./assets/banner-dark.svg" width="100%" />
   </picture>
 </div>
 
 <br />
 
-你好！欢迎来到 **potatomilk666** 的 GitHub 小窝 👋  
-刚来到 GitHub 新手村，正在慢慢探索好玩的项目、工具与代码世界，也把这里当作记录兴趣和折腾日常的小角落。
+`// WELCOME TO POTATOMILK_OS · 2000`
 
-### ✨ 兴趣地图 · What I'm Into
+你好！欢迎来到 **potatomilk666** 的 GitHub 主页 ✦  
+热衷**单机游戏**的快乐生活玩家，刚登陆 GitHub 新手村，正在按自己的节奏探索好玩的项目、工具与代码世界。
+
+### ✦ 兴趣频道 · `PLAYER_01.CHANNELS`
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/vibes-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/vibes-light.svg" />
-    <img alt="potatomilk666 Interests Bento Grid" src="./assets/vibes-dark.svg" width="100%" />
+    <img alt="potatomilk666 Y2K Interests Bento Grid" src="./assets/vibes-dark.svg" width="100%" />
   </picture>
 </div>
 
-### 🧾 个人档案 · `potatomilk.yaml`
+### ✦ 玩家档案 · `potatomilk_2000.yml`
 
 ```yaml
-id: potatomilk666
-status: "GitHub 新手探索中 ✨"
-loves:
-  - 🎵 音乐        # 戴上耳机，世界静音
-  - 🎮 电子游戏     # 随时开一把，快乐加倍
-  - 🔧 硬件设备     # 折腾数码外设与好玩的新硬件
-  - 😴 睡觉        # 人类最高效的充电方式
-  - 🍜 美食        # 唯有美味与好觉不可辜负
-daily_loop: "干饭 → 听歌 / 打游戏 / 折腾硬件 → 睡觉 → 无限循环"
+player: potatomilk666
+mode: "1P ONLY · 单机游戏沉浸党"
+status: "GitHub 新手村探索中 ✦"
+favorite_stuff:
+  - 🎮 单机游戏     # 独享好剧情与自由世界，随时存档，快乐通关
+  - 🎵 音乐        # 戴上耳机，切入自己的专属 BGM
+  - 🔧 硬件设备     # 沉迷研究数码外设与好玩的新硬件
+  - 😴 睡觉        # 最强回血方式，一觉回满 100% 电量
+  - 🍜 美食        # 现实世界的终极回血道具 (HP +999)
+daily_loop: "干饭 (HP+999) → 听歌 / 折腾硬件 / 沉浸打单机 → 睡觉存档 → 循环"
 ```
 
-### 🌱 新手小目标 · Little Milestones
+### ✦ 存档进度 · `SAVE_SLOTS`
 
-- [x] 点亮 GitHub 个人主页名片
-- [ ] 上传第一个好玩的小项目
-- [ ] 探索更多有趣的开源项目与实用工具
+- [x] `SLOT 01` · 点亮 Y2K 风格 GitHub 个人主页名片
+- [ ] `SLOT 02` · 上传第一个好玩的小项目
+- [ ] `SLOT 03` · 持续收集和折腾更多有趣的工具与代码
 
 ---
 
 <div align="center">
-  <sub>Thanks for stopping by! ☕ 感谢路过，欢迎随时来逛逛</sub>
+  <sub>✦ PRESS START ANYTIME · 感谢路过，欢迎随时来逛逛 ✦</sub>
 </div>
